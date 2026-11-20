@@ -1,0 +1,383 @@
+/* 201126 */
+:root {--veyra_skin_clinicxyz-green:#A8D5C8;--veyra_skin_clinicxyz-dark:#425b49;--veyra_skin_clinicxyz-cream:#f6f5ef;--veyra_skin_clinicxyz-gold:#A8D5C8;--veyra_skin_clinicxyz-text:#000;}
+* {box-sizing:border-box;}
+html {scroll-behavior:smooth;}
+body {margin:0;background:#fff;color:var(--veyra_skin_clinicxyz-text);font-family:"DM Sans",Arial,sans-serif;}
+a {text-decoration:none;color:inherit;}
+.veyra_skin_clinicxyz-shell {width:100%;overflow:hidden;}
+.veyra_skin_clinicxyz-wrap {width:min(1180px,calc(100% - 56px));margin:0 auto;}
+.veyra_skin_clinicxyz-header {height:82px;background:rgba(255,255,255,.98);position:sticky;top:0;z-index:9999;border-bottom:1px solid #eeeee8;transition:height .3s ease,box-shadow .3s ease;}
+.veyra_skin_clinicxyz-header-inner {height:100%;display:flex;align-items:center;justify-content:space-between;gap:28px;}
+.veyra_skin_clinicxyz-header.scrolled {height:70px;box-shadow:0 4px 18px rgba(0,0,0,.09);}
+.veyra_skin_clinicxyz-brand {display:flex;align-items:center;gap:7px;min-width:155px;color:var(--veyra_skin_clinicxyz-green);}
+.veyra_skin_clinicxyz-brand-symbol {width:30px;height:34px;flex:none;}
+.veyra_skin_clinicxyz-brand-copy {line-height:1;}
+.veyra_skin_clinicxyz-brand-name {font:500 27px/1 "Playfair Display",Georgia,serif;letter-spacing:2.5px;}
+.veyra_skin_clinicxyz-brand-caption {display:block;margin-top:5px;text-align:center;font-size:9px;letter-spacing:2px;}
+.veyra_skin_clinicxyz-nav {display:flex;align-items:center;gap:clamp(15px,2.4vw,34px);margin-left:auto;}
+.veyra_skin_clinicxyz-nav a {font-size:13px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:#60675e;white-space:nowrap;}
+.veyra_skin_clinicxyz-nav a:hover {color:var(--veyra_skin_clinicxyz-green);}
+.veyra_skin_clinicxyz-book {display:inline-flex;align-items:center;justify-content:center;padding:14px 21px;background:var(--veyra_skin_clinicxyz-green);color:#fff;font-size:12px;font-weight:700;letter-spacing:.7px;text-transform:uppercase;white-space:nowrap;border-radius:12px;}
+.veyra_skin_clinicxyz-toggle {display:none;border:0;background:none;color:var(--veyra_skin_clinicxyz-green);font-size:25px;}
+.veyra_skin_clinicxyz-hero {min-height:465px;position:relative;display:flex;align-items:center;background-image:linear-gradient(90deg,rgba(248,247,240,.99) 0%,rgba(248,247,240,.97) 29%,rgba(248,247,240,.76) 43%,rgba(248,247,240,.12) 65%,rgba(248,247,240,0) 100%),url("https://cdn.shopify.com/s/files/1/0843/7026/0002/files/Minimalist_Spa_Room_with_Botanical_Artwork.png?v=1793876697");background-position:center,center 52%;background-size:cover;background-repeat:no-repeat;}
+@media screen and (max-width:767px) {
+.veyra_skin_clinicxyz-hero {background-image:none !important;background-color:#F7F5EF !important;min-height:auto;}
+}
+.veyra_skin_clinicxyz-hero {position:relative;overflow:hidden;isolation:isolate;}
+.veyra_skin_clinicxyz-hero::before {content:"";position:absolute;left:-52px;top:0;bottom:0;width:210px;pointer-events:none;z-index:1;background-image:url("https://cdn.shopify.com/s/files/1/0843/7026/0002/files/Soft_Green_Botanical_Branch_Cluster.png?v=1793877241");background-repeat:no-repeat;background-position:left center;background-size:contain;filter:blur(1.5px);}
+@media screen and (max-width:767px) {
+.clinic-features {display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px;padding:20px 10px;width:100%;box-sizing:border-box;margin-top:-50px;}
+.clinic-features .feature-item {display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;flex:none;width:100%;min-width:0;min-height:90px;border-right:none;text-align:center;box-sizing:border-box;}
+.clinic-features .feature-icon {display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.clinic-features .feature-item span {display:block;font-size:13px;line-height:1.4;text-align:center;font-weight:600;}
+.clinic-features .feature-item span br {display:none;}
+}
+.veyra_skin_clinicxyz-hero-content {position:relative;z-index:1;width:48%;max-width:510px;padding:60px 0 65px;}
+.veyra_skin_clinicxyz-kicker {margin:0 0 12px;color:var(--veyra_skin_clinicxyz-gold);font-size:13px;font-weight:700;letter-spacing:2.3px;text-transform:uppercase;}
+.veyra_skin_clinicxyz-hero h1 {margin:0;color:var(--veyra_skin_clinicxyz-green);font:400 clamp(40px,4.6vw,60px)/1.06 "Playfair Display",Georgia,serif;letter-spacing:-1.2px;}
+.veyra_skin_clinicxyz-description {max-width:400px;margin:18px 0 20px;font-size:15px;line-height:1.4;color:#000;}
+.veyra_skin_clinicxyz-actions {display:flex;gap:9px;flex-wrap:wrap;}
+.veyra_skin_clinicxyz-primary,
+.veyra_skin_clinicxyz-secondary {display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 16px;font-size:12px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;}
+.veyra_skin_clinicxyz-primary {background:var(--veyra_skin_clinicxyz-green);color:#fff!important;border:1px solid var(--veyra_skin_clinicxyz-green);}
+.veyra_skin_clinicxyz-secondary {background:rgba(255,255,255,.72);border:1px solid #A8D5C8;color:var(--veyra_skin_clinicxyz-green)!important;}
+.veyra_skin_clinicxyz-features {background:#fbfaf6;border-top:1px solid #eeece4;border-bottom:1px solid #eeece4;}
+.veyra_skin_clinicxyz-feature-grid {display:grid;grid-template-columns:repeat(4,1fr);min-height:92px;align-items:center;}
+.veyra_skin_clinicxyz-feature {display:flex;align-items:center;justify-content:center;gap:10px;padding:12px 9px;border-right:1px solid #e8e4da;}
+.veyra_skin_clinicxyz-feature:last-child {border-right:0;}
+.veyra_skin_clinicxyz-feature-icon {width:35px;height:35px;flex:0 0 35px;border:1px solid #d9c9af;border-radius:50%;display:grid;place-items:center;color:var(--veyra_skin_clinicxyz-gold);font:18px "Playfair Display",serif;}
+.veyra_skin_clinicxyz-feature-title {display:block;color:var(--veyra_skin_clinicxyz-green);font:500 13px "Playfair Display",Georgia,serif;}
+.veyra_skin_clinicxyz-feature-sub {display:block;margin-top:4px;color:#85877f;font-size:8px;line-height:1.4;}
+.veyra_skin_clinicxyz-footer {background:#fff;padding:34px 0 16px;}
+.veyra_skin_clinicxyz-footer-grid {display:grid;grid-template-columns:1.2fr .72fr 1fr .95fr;gap:30px;align-items:start;}
+.veyra_skin_clinicxyz-footer .veyra_skin_clinicxyz-brand {margin-bottom:12px;}
+.veyra_skin_clinicxyz-footer .veyra_skin_clinicxyz-brand-name {font-size:28px;}
+.veyra_skin_clinicxyz-footer-intro {max-width:100%;margin:0;color:#000;font-size:15px;line-height:1.4;}
+.veyra_skin_clinicxyz-footer-heading {margin:2px 0 12px;color:#000;font:500 16px "Playfair Display",Georgia,serif;}
+.veyra_skin_clinicxyz-footer-links {display:grid;gap:7px;}
+.veyra_skin_clinicxyz-footer-links a,
+.veyra_skin_clinicxyz-footer-links p {margin:0;color:#000;font-size:15px;line-height:1.4;}
+.veyra_skin_clinicxyz-footer-links a:hover {color:var(--veyra_skin_clinicxyz-green);text-decoration: none;}
+.veyra_skin_clinicxyz-footer-flourish {min-height:100px;display:flex;align-items:center;justify-content:center;gap:10px;color:#000;}
+.veyra_skin_clinicxyz-footer-leaf {width:75px;height:95px;opacity:.7;}
+.veyra_skin_clinicxyz-footer-script {font:italic 35px/1.5 "Playfair Display",Georgia,serif;}
+.veyra_skin_clinicxyz-footer-bottom {display:flex;justify-content:space-between;gap:12px;border-top:1px solid #efede7;margin-top:24px;padding-top:12px;color:#000;font-size:15px;}
+@media(max-width:850px) {
+.veyra_skin_clinicxyz-wrap {width:calc(100% - 38px);}
+.veyra_skin_clinicxyz-header {height:72px;}
+.veyra_skin_clinicxyz-brand {min-width:auto;}
+.veyra_skin_clinicxyz-nav {gap:13px;}
+.veyra_skin_clinicxyz-nav a {font-size:11px;}
+.veyra_skin_clinicxyz-book {padding:12px 13px;font-size:10px;}
+.veyra_skin_clinicxyz-hero {min-height:420px;}
+.veyra_skin_clinicxyz-hero-content {width:53%;}
+.veyra_skin_clinicxyz-feature {gap:7px;}
+.veyra_skin_clinicxyz-feature-title {font-size:11px;}
+.veyra_skin_clinicxyz-footer-grid {grid-template-columns:1.1fr .8fr 1fr;}
+.veyra_skin_clinicxyz-footer-flourish {display:none;}
+}
+@media screen and (max-width:749px) {
+.veyra_skin_clinicxyz-primary,
+.veyra_skin_clinicxyz-secondary {gap:6px;padding:10px 9px!important;font-size:11px!important;font-weight:700;letter-spacing:.3px;text-transform:uppercase;}
+}
+@media(max-width:620px) {
+.veyra_skin_clinicxyz-wrap {width:calc(100% - 32px);}
+.veyra_skin_clinicxyz-header {height:66px;}
+.veyra_skin_clinicxyz-header.scrolled {height:60px;}
+.veyra_skin_clinicxyz-brand-symbol {width:27px;height:30px;}
+.veyra_skin_clinicxyz-brand-name {font-size:22px;}
+.veyra_skin_clinicxyz-toggle {display:block;}
+.veyra_skin_clinicxyz-book {display:none;}
+.veyra_skin_clinicxyz-nav {display:none;position:absolute;top:100%;left:0;right:0;background:#fff;padding:10px 18px 16px;box-shadow:0 10px 18px #28322818;}
+.veyra_skin_clinicxyz-nav.veyra_skin_clinicxyz-nav-open {display:grid;gap:0;}
+.veyra_skin_clinicxyz-nav a {padding:12px 3px;border-bottom:1px solid #efede7;font-size:13px;}
+.veyra_skin_clinicxyz-hero {background-color:#F7F5EF;/*z-index:1;*/}
+.veyra_skin_clinicxyz-hero-content {width:100%;max-width:440px;}
+.veyra_skin_clinicxyz-hero h1 {font-size:32px !important;font-weight:600;font-family:inherit;}
+.veyra_skin_clinicxyz-description {max-width:365px;font-size:13.5px;}
+.veyra_skin_clinicxyz-feature-grid {grid-template-columns:repeat(2,1fr);padding:6px 0;}
+.veyra_skin_clinicxyz-feature {justify-content:flex-start;padding:12px 6px;border-right:0;}
+.veyra_skin_clinicxyz-feature:nth-child(odd) {border-right:1px solid #e8e4da;}
+.veyra_skin_clinicxyz-feature:nth-child(-n+2) {border-bottom:1px solid #e8e4da;}
+.veyra_skin_clinicxyz-footer-grid {grid-template-columns:1fr 1fr;gap:25px 18px;}
+.veyra_skin_clinicxyz-footer-brand {grid-column:1/-1;}
+.veyra_skin_clinicxyz-footer-bottom {flex-direction:column;}
+}
+@media(max-width:360px) {
+.veyra_skin_clinicxyz-actions {max-width:230px;}
+.veyra_skin_clinicxyz-primary,
+.veyra_skin_clinicxyz-secondary {width:100%;}
+}
+.veyra_skin_clinicxyz-logo {width:105px;height:auto;display:block;}
+/* section 8 */
+.clinic-features {display:flex;align-items:center;justify-content:space-around;background:#F7F5EF;padding:18px 25px;gap:20px;}
+.feature-item {display:flex;align-items:center;gap:15px;flex:1;justify-content:center;border-right:1px solid #A8D5C8;min-height:48px;color:#343434;font-size:14px;line-height:1.5;}
+.feature-item:last-child {border-right:none;}
+.feature-icon {width:46px;height:46px;min-width:46px;border:1.5px solid #A8D5C8;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#A8D5C8;font-size:21px;}
+ /* section 2  */
+.veyra_skin_clinicxyzq-section {width:100%;padding:8px;background:#F7F5EF;box-sizing:border-box;overflow:hidden;}
+.veyra_skin_clinicxyzq-container {width:100%;max-width:1600px;margin:0 auto;display:grid;grid-template-columns:1.08fr .85fr .29fr;gap:32px;align-items:center;min-height:265px;background:#F7F5EF;}
+.veyra_skin_clinicxyzq-image {width:100%;height:375px;overflow:hidden;border-radius:5px;border:1px solid #C5DCCF;}
+.veyra_skin_clinicxyzq-image img {width:100%;height:100%;display:block;object-fit:cover;object-position:top center;}
+.veyra_skin_clinicxyzq-content {padding:18px 0;}
+.veyra_skin_clinicxyzq-eyebrow {display:block;font-size:11px;font-weight:700;letter-spacing:2px;color:#A8D5C8;margin-bottom:10px;}
+.veyra_skin_clinicxyzq-content h2 {font-family:Georgia,"Times New Roman",serif;font-size:clamp(27px,3vw,38px);font-weight:400;line-height:1.12;color:#1d2b3b;margin:0 0 12px;}
+.veyra_skin_clinicxyzq-content p {font-family:Arial,sans-serif;font-size:13.5px;line-height:1.6;color:#3e454b;margin:0 0 15px;max-width:460px;}
+.veyra_skin_clinicxyzq-button {display:inline-flex;align-items:center;justify-content:center;gap:14px;background:#A8D5C8;color:#fff !important;text-decoration:none !important;padding:12px 22px;border-radius:5px;font-family:Arial,sans-serif;font-size:13px;transition:background .3s ease;}
+.veyra_skin_clinicxyzq-button:hover {background:#B8D8CC;color:#fff !important;}
+.veyra_skin_clinicxyzq-button span {font-size:18px;line-height:1;}
+.veyra_skin_clinicxyzq-quote {min-height:215px;padding:18px 12px;background:#f7f5ef;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center;box-sizing:border-box;}
+.veyra_skin_clinicxyzq-quote-mark {font-family:Georgia,serif;font-size:42px;line-height:.8;color:#A8D5C8;}
+.veyra_skin_clinicxyzq-quote p {font-family:Georgia,"Times New Roman",serif;font-size:19px;font-style:italic;line-height:1.35;color:#A8D5C8;margin:8px 0 14px;position:relative;z-index:2;}
+.veyra_skin_clinicxyzq-quote-line {width:32px;height:2px;background:#A8D5C8;display:block;}
+.veyra_skin_clinicxyzq-leaf {position:absolute;width:95px;height:105px;right:-15px;bottom:-25px;opacity:.85;}
+.veyra_skin_clinicxyzq-leaf svg {width:100%;height:100%;}
+@media(max-width:900px) {
+.veyra_skin_clinicxyzq-container {grid-template-columns:1fr 1fr;gap:22px;padding-right:15px;}
+.veyra_skin_clinicxyzq-image {height:260px;}
+.veyra_skin_clinicxyzq-content h2 {font-size:29px;}
+.veyra_skin_clinicxyzq-quote {display:none;}
+}
+@media(max-width:600px) {
+.veyra_skin_clinicxyzq-section {padding:10px;}
+.veyra_skin_clinicxyzq-container {display:flex;flex-direction:column;gap:0;padding:0;}
+.veyra_skin_clinicxyzq-image {width:100%;height:100%;border-radius:5px;}
+.veyra_skin_clinicxyzq-content {width:100%;padding:24px 15px;box-sizing:border-box;}
+.veyra_skin_clinicxyzq-content h2 {font-size:29px;line-height:1.15;}
+.veyra_skin_clinicxyzq-content p {font-size:13px;}
+.veyra_skin_clinicxyzq-button {padding:12px 18px;}
+.veyra_skin_clinicxyzq-quote {display:flex;width:100%;min-height:150px;padding:18px 20px;}
+.veyra_skin_clinicxyzq-quote p {font-size:18px;}
+}
+  /* section 3  */
+.veyra_skin_clinicxyzw-section {width:100%;padding:15px 12px;background:#F7F5EF;box-sizing:border-box;}
+.veyra_skin_clinicxyzw-container {width:100%;max-width:1500px;margin:0 auto;}
+.veyra_skin_clinicxyzw-header {text-align:center;margin-bottom:14px;}
+.veyra_skin_clinicxyzw-header>span {display:block;color:#A8D5C8;font-family:Arial,sans-serif;font-size:10px;font-weight:700;letter-spacing:2px;margin-bottom:4px;}
+.veyra_skin_clinicxyzw-header h2 {font-family:Georgia,"Times New Roman",serif;font-size:clamp(24px,3vw,34px);font-weight:400;color:#253247;line-height:1.15;margin:0 0 6px;}
+.veyra_skin_clinicxyzw-header p {font-family:Arial,sans-serif;font-size:12px;color:#555;line-height:1.5;margin:0;}
+.veyra_skin_clinicxyzw-grid {display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:12px;}
+.veyra_skin_clinicxyzw-card {grid-column:span 4;min-width:0;background:#fcfbf8;border:1px solid #C5DCCF;border-radius:7px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s ease,box-shadow .3s ease;}
+.veyra_skin_clinicxyzw-card:nth-child(n+6) {grid-column:span 5;}
+.veyra_skin_clinicxyzw-card:hover {transform:translateY(-3px);box-shadow:0 5px 18px rgba(40,35,25,.08);}
+.veyra_skin_clinicxyzw-image {width:100%;height:auto;overflow:hidden;background:#eee9df;max-height:100%;}
+.veyra_skin_clinicxyzw-card:nth-child(7) .veyra_skin_clinicxyzw-image {height:214px;object-fit:cover;}
+.veyra_skin_clinicxyzw-image img {display:block;width:100%;height:auto;object-fit:cover;transition:transform .4s ease;}
+.veyra_skin_clinicxyzw-card:hover .veyra_skin_clinicxyzw-image img {transform:scale(1.04);}
+.veyra_skin_clinicxyzw-card-content {padding:10px 11px 12px;display:flex;flex-direction:column;flex:1;}
+.veyra_skin_clinicxyzw-card-content h3 {font-family:Arial,sans-serif;font-size:13px;font-weight:700;line-height:1.3;color:#25303c;margin:0 0 6px;}
+.veyra_skin_clinicxyzw-card-content p {font-family:Arial,sans-serif;font-size:13.5px;line-height:1.4;color:#555b5e;margin:0 0 10px;}
+.veyra_skin_clinicxyzw-card-content a {display:inline-flex;align-items:center;gap:5px;margin-top:auto;width:fit-content;color:#A8D5C8;font-family:Arial,sans-serif;font-size:11px;font-weight:500;text-decoration:none;}
+.veyra_skin_clinicxyzw-card-content a span {font-size:15px;transition:transform .3s ease;}
+.veyra_skin_clinicxyzw-card-content a:hover span {transform:translateX(4px);}
+@media(max-width:1024px) {
+.veyra_skin_clinicxyzw-grid {grid-template-columns:repeat(3,minmax(0,1fr));}
+.veyra_skin_clinicxyzw-card,
+.veyra_skin_clinicxyzw-card:nth-child(n+6) {grid-column:span 1;}
+.veyra_skin_clinicxyzw-image {height:130px;}
+}
+@media(max-width:600px) {
+.veyra_skin_clinicxyzw-section {padding:20px 12px;}
+.veyra_skin_clinicxyzw-header {margin-bottom:18px;}
+.veyra_skin_clinicxyzw-header h2 {font-size:25px;}
+.veyra_skin_clinicxyzw-header p {font-size:13px;}
+.veyra_skin_clinicxyzw-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+.veyra_skin_clinicxyzw-card,
+.veyra_skin_clinicxyzw-card:nth-child(n+6) {grid-column:span 1;}
+.veyra_skin_clinicxyzw-image {height:115px;}
+.veyra_skin_clinicxyzw-card-content {padding:9px;}
+.veyra_skin_clinicxyzw-card-content h3 {font-size:12px;}
+.veyra_skin_clinicxyzw-card-content p {font-size:13px;}
+.veyra_skin_clinicxyzw-card:nth-child(7) .veyra_skin_clinicxyzw-image {height:117px;object-fit:cover;}
+}
+@media(max-width:360px) {
+.veyra_skin_clinicxyzw-grid {grid-template-columns:1fr;}
+.veyra_skin_clinicxyzw-image {height:170px;}
+}
+  /* section 4  */
+.veyra_skin_clinicxyze-section{width:100%;padding:8px;background:#F7F5EF;box-sizing:border-box;overflow:hidden;}
+.veyra_skin_clinicxyze-container{width:100%;max-width:1600px;margin:0 auto;display:grid;grid-template-columns:1.08fr 1fr .68fr;gap:30px;align-items:center;}
+.veyra_skin_clinicxyze-image{width:100%;height:520px;overflow:hidden;border-radius:5px;}
+.veyra_skin_clinicxyze-image img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;border:1px solid #C5DCCF;border-radius:5px;}
+.veyra_skin_clinicxyze-content{padding:15px 0;}
+.veyra_skin_clinicxyze-eyebrow{display:block;font-family:Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:2px;color:#C5DCCF;margin-bottom:8px;}
+.veyra_skin_clinicxyze-content h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(27px,3vw,36px);font-weight:400;line-height:1.15;color:#253247;margin:0 0 12px;}
+.veyra_skin_clinicxyze-content p{font-family:Arial,sans-serif;font-size:13.5px;line-height:1.4;color:#45494d;margin:0 0 10px;}
+.veyra_skin_clinicxyze-button{display:inline-flex;align-items:center;justify-content:center;gap:12px;margin-top:3px;padding:11px 22px;background:#A8D5C8;color:#fff!important;border-radius:5px;font-family:Arial,sans-serif;font-size:13px;text-decoration:none!important;transition:background .3s ease;}
+.veyra_skin_clinicxyze-button:hover{background:#B8D8CC;color:#fff!important;}
+.veyra_skin_clinicxyze-button span{font-size:18px;transition:transform .3s ease;}
+.veyra_skin_clinicxyze-button:hover span{transform:translateX(4px);}
+.veyra_skin_clinicxyze-features{height:100%;min-height:250px;border-left:1px solid #eee8dd;padding-left:22px;display:flex;flex-direction:column;justify-content:center;gap:10px;}
+.veyra_skin_clinicxyze-feature{display:flex;align-items:center;gap:12px;}
+.veyra_skin_clinicxyze-icon{width:29px;height:29px;min-width:29px;border:1.5px solid #A8D5C8;border-radius:50%;display:flex;justify-content:center;align-items:center;color:#A8D5C8;font-family:Georgia,serif;font-size:17px;box-sizing:border-box;}
+.veyra_skin_clinicxyze-feature p{font-family:Arial,sans-serif;font-size:13.5px;line-height:1.35;color:#35404a;margin:0;}
+@media(max-width:1024px){
+.veyra_skin_clinicxyze-container{grid-template-columns:1fr 1fr;gap:22px;}
+.veyra_skin_clinicxyze-image{height:280px;}
+.veyra_skin_clinicxyze-features{grid-column:1/-1;border-left:none;border-top:1px solid #eee8dd;padding:18px 0 5px;min-height:auto;display:grid;grid-template-columns:repeat(2,1fr);gap:14px 20px;}
+}
+@media(max-width:600px){
+.veyra_skin_clinicxyze-section{padding:12px;}
+.veyra_skin_clinicxyze-container{display:flex;flex-direction:column;gap:18px;}
+.veyra_skin_clinicxyze-image{width:100%;height:100%;}
+.veyra_skin_clinicxyze-content{width:100%;padding:5px;box-sizing:border-box;}
+.veyra_skin_clinicxyze-content h2{font-size:29px;}
+.veyra_skin_clinicxyze-content p{font-size:13px;line-height:1.65;}
+.veyra_skin_clinicxyze-features{width:100%;grid-column:auto;border-left:none;border-top:1px solid #eee8dd;padding:18px 5px;display:grid;grid-template-columns:1fr;gap:13px;box-sizing:border-box;}
+.veyra_skin_clinicxyze-feature p{font-size:13px;}
+}
+@media(max-width:380px){
+.veyra_skin_clinicxyze-image{height:240px;}
+.veyra_skin_clinicxyze-content h2{font-size:26px;}
+}
+
+  /* section 5  */
+.veyra_skin_clinicxyzr-section{width:100%;position:relative;overflow:hidden;box-sizing:border-box;padding:20px 25px 24px;background:#F7F5EF;}
+.veyra_skin_clinicxyzr-container{width:100%;max-width:1450px;margin:0 auto;position:relative;z-index:2;}
+.veyra_skin_clinicxyzr-header{text-align:center;margin-bottom:23px;}
+.veyra_skin_clinicxyzr-header span{display:block;font-family:Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:2.5px;color:#A8D5C8;margin-bottom:6px;}
+.veyra_skin_clinicxyzr-header h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(25px,3vw,36px);font-weight:400;line-height:1.2;color:#263448;margin:0;}
+.veyra_skin_clinicxyzr-steps{display:grid;grid-template-columns:1fr 35px 1fr 35px 1fr 35px 1fr;align-items:start;gap:10px;}
+.veyra_skin_clinicxyzr-step{min-width:0;text-align:center;}
+.veyra_skin_clinicxyzr-image-wrap{position:relative;width:100%;height:auto;margin-bottom:12px;}
+.veyra_skin_clinicxyzr-image-wrap img{width:100%;height:auto;display:block;object-fit:cover;border-radius:9px;border:1px solid #C5DCCF;}
+.veyra_skin_clinicxyzr-number{position:absolute;top:-14px;left:-12px;z-index:3;width:55px;height:55px;border-radius:50%;background:#f4e9d8;border:2px solid #C5DCCF;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;font-size:23px;font-weight:700;color:#263448;box-shadow:0 2px 5px rgba(0,0,0,.04);box-sizing:border-box;}
+.veyra_skin_clinicxyzr-step h3{font-family:Arial,sans-serif;font-size:14px;font-weight:700;line-height:1.35;color:#263448;margin:0 0 7px;}
+.veyra_skin_clinicxyzr-step p{font-family:Arial,sans-serif;font-size:13.5px;line-height:1.45;color:#555b60;margin:0 auto;max-width:245px;}
+.veyra_skin_clinicxyzr-arrow{color:#A8D5C8;font-size:32px;font-family:Arial,sans-serif;text-align:center;padding-top:28px;line-height:1;}
+.veyra_skin_clinicxyzr-leaf{position:absolute;width:115px;height:150px;z-index:1;pointer-events:none;opacity:.85;}
+.veyra_skin_clinicxyzr-leaf svg{width:100%;height:100%;}
+.veyra_skin_clinicxyzr-leaf-left{left:-18px;top:0;}
+.veyra_skin_clinicxyzr-leaf-right{right:-18px;top:0;}
+@media(max-width:900px){
+.veyra_skin_clinicxyzr-section{padding:25px 20px;}
+.veyra_skin_clinicxyzr-steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:35px 25px;}
+.veyra_skin_clinicxyzr-arrow{display:none;}
+.veyra_skin_clinicxyzr-image-wrap{height:160px;}
+.veyra_skin_clinicxyzr-number{width:48px;height:48px;font-size:20px;}
+.veyra_skin_clinicxyzr-step h3{font-size:14px;}
+}
+@media(max-width:600px){
+.veyra_skin_clinicxyzr-section{padding:28px 16px;}
+.veyra_skin_clinicxyzr-header{margin-bottom:28px;}
+.veyra_skin_clinicxyzr-header h2{font-size:27px;max-width:360px;margin:0 auto;}
+.veyra_skin_clinicxyzr-header span{font-size:10px;letter-spacing:2px;}
+.veyra_skin_clinicxyzr-steps{grid-template-columns:1fr;gap:30px;}
+.veyra_skin_clinicxyzr-step{max-width:420px;width:100%;margin:0 auto;}
+.veyra_skin_clinicxyzr-image-wrap{height:auto;margin-bottom:14px;}
+.veyra_skin_clinicxyzr-number{width:50px;height:50px;top:-12px;left:-8px;}
+.veyra_skin_clinicxyzr-step h3{font-size:15px;}
+.veyra_skin_clinicxyzr-step p{font-size:13px;max-width:320px;}
+.veyra_skin_clinicxyzr-leaf{width:75px;height:105px;opacity:.55;}
+}
+    /* section 6  */
+.veyra_skin_clinicxyzt-section{width:100%;padding:28px 30px;background:#F7F5EF;box-sizing:border-box;}
+.veyra_skin_clinicxyzt-container{width:100%;max-width:1500px;margin:0 auto;display:grid;grid-template-columns:.95fr 1.15fr 1fr;gap:30px;align-items:start;}
+.veyra_skin_clinicxyzt-intro{padding:3px 0;}
+.veyra_skin_clinicxyzt-eyebrow{display:block;font-family:Arial,sans-serif;font-size:12px;font-weight:700;letter-spacing:2.5px;color:#a97848;margin-bottom:7px;}
+.veyra_skin_clinicxyzt-intro h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(28px,3vw,38px);font-weight:400;line-height:1.12;color:#263448;margin:0 0 10px;}
+.veyra_skin_clinicxyzt-intro p{font-family:Arial,sans-serif;font-size:14px;line-height:1.6;color:#45494d;margin:0 0 15px;max-width:390px;}
+.veyra_skin_clinicxyzt-button{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:13px 24px;background:#A8D5C8;color:#fff!important;text-decoration:none!important;font-family:Arial,sans-serif;font-size:13px;border-radius:5px;transition:background 0.3s ease;}
+.veyra_skin_clinicxyzt-button:hover{background:#B8D8CC;color:#fff!important;}
+.veyra_skin_clinicxyzt-button span{font-size:18px;}
+.veyra_skin_clinicxyzt-column{display:flex;flex-direction:column;gap:0;min-width:0;}
+.veyra_skin_clinicxyzt-item{background:rgba(255,255,255,.55);border:1px solid #ebe6dc;border-radius:5px;margin-bottom:0;overflow:hidden;transition:background 0.3s ease;}
+.veyra_skin_clinicxyzt-item+.veyra_skin_clinicxyzt-item{border-top:0;}
+.veyra_skin_clinicxyzt-item:first-child{border-radius:6px 6px 0 0;}
+.veyra_skin_clinicxyzt-item:last-child{border-radius:0 0 6px 6px;}
+.veyra_skin_clinicxyzt-item:only-child{border-radius:6px;}
+.veyra_skin_clinicxyzt-item summary{list-style:none;cursor:pointer;padding:13px 17px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-family:Arial,sans-serif;font-size:13px;line-height:1.45;font-weight:500;color:#303a45;transition:background 0.3s ease;}
+.veyra_skin_clinicxyzt-item summary::-webkit-details-marker{display:none;}
+.veyra_skin_clinicxyzt-item summary:hover{background:#f5f1e9;}
+.veyra_skin_clinicxyzt-icon{width:17px;height:17px;min-width:17px;position:relative;display:inline-block;}
+.veyra_skin_clinicxyzt-icon::before,.veyra_skin_clinicxyzt-icon::after{content:"";position:absolute;background:#ad7a43;border-radius:2px;top:50%;left:50%;transform:translate(-50%,-50%);}
+.veyra_skin_clinicxyzt-icon::before{width:11px;height:2px;}
+.veyra_skin_clinicxyzt-icon::after{width:2px;height:11px;transition:transform 0.25s ease;}
+.veyra_skin_clinicxyzt-item[open]{background:#fff;}
+.veyra_skin_clinicxyzt-item[open] .veyra_skin_clinicxyzt-icon::after{transform:translate(-50%,-50%) rotate(90deg);opacity:0;}
+.veyra_skin_clinicxyzt-answer{padding:0 17px 15px;font-family:Arial,sans-serif;font-size:12px;line-height:1.65;color:#62666a;animation:veyra_skin_clinicxyzt-fade 0.25s ease;}
+@keyframes veyra_skin_clinicxyzt-fade{
+from{opacity:0;transform:translateY(-5px);}
+to{opacity:1;transform:translateY(0);}
+}
+@media(max-width:1000px){
+.veyra_skin_clinicxyzt-container{grid-template-columns:1fr 1fr;gap:20px;}
+.veyra_skin_clinicxyzt-intro{grid-column:1/-1;text-align:center;}
+.veyra_skin_clinicxyzt-intro p{margin-left:auto;margin-right:auto;}
+.veyra_skin_clinicxyzt-intro h2{font-size:32px;}
+}
+@media(max-width:600px){
+.veyra_skin_clinicxyzt-section{padding:30px 15px;}
+.veyra_skin_clinicxyzt-container{display:flex;flex-direction:column;gap:22px;}
+.veyra_skin_clinicxyzt-intro{text-align:left;width:100%;}
+.veyra_skin_clinicxyzt-intro h2{font-size:30px;}
+.veyra_skin_clinicxyzt-intro p{font-size:13px;}
+.veyra_skin_clinicxyzt-column{width:100%;}
+.veyra_skin_clinicxyzt-item summary{padding:14px 13px;font-size:12px;}
+.veyra_skin_clinicxyzt-answer{padding:0 13px 14px;font-size:12px;}
+.veyra_skin_clinicxyzt-button{padding:12px 20px;}
+}
+ /* section 7  */
+.veyra_skin_clinicxyzy-section{width:100%;position:relative;overflow:hidden;box-sizing:border-box;padding:17px 30px;background:#F7F5EF;}
+.veyra_skin_clinicxyzy-container{width:100%;max-width:1450px;margin:0 auto;position:relative;z-index:2;display:grid;grid-template-columns:1.2fr 1px 1fr auto;align-items:center;gap:25px;}
+.veyra_skin_clinicxyzy-heading h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(22px,2.3vw,31px);font-weight:400;line-height:1.12;color:#273548;margin:0;}
+.veyra_skin_clinicxyzy-divider{width:1px;height:48px;background:#A8D5C8;}
+.veyra_skin_clinicxyzy-description p{font-family:Arial,sans-serif;font-size:13.5px;line-height:1.4;color:#51565a;margin:0;max-width:380px;}
+.veyra_skin_clinicxyzy-buttons{display:flex;align-items:center;justify-content:flex-end;gap:12px;}
+.veyra_skin_clinicxyzy-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:11px 16px;border-radius:6px;font-family:Arial,sans-serif;font-size:12px;font-weight:500;text-decoration:none!important;white-space:nowrap;transition:all 0.3s ease;}
+.veyra_skin_clinicxyzy-btn span{font-size:17px;line-height:1;transition:transform 0.3s ease;}
+.veyra_skin_clinicxyzy-btn:hover span{transform:translateX(4px);}
+.veyra_skin_clinicxyzy-btn-primary{background:#A8D5C8;border:1px solid #A8D5C8;color:#ffffff!important;}
+.veyra_skin_clinicxyzy-btn-primary:hover{background:#B8D8CC;border-color:#B8D8CC;color:#ffffff!important;}
+.veyra_skin_clinicxyzy-btn-secondary{background:transparent;border:1px solid #C5DCCF;color:#35404b!important;}
+.veyra_skin_clinicxyzy-btn-secondary:hover{background:#A8D5C8;color:#fff!important;}
+.veyra_skin_clinicxyzy-leaf{position:absolute;top:50%;width:95px;height:110px;transform:translateY(-50%);z-index:1;pointer-events:none;}
+.veyra_skin_clinicxyzy-leaf svg{width:100%;height:100%;display:block;}
+.veyra_skin_clinicxyzy-leaf-left{left:-15px;}
+.veyra_skin_clinicxyzy-leaf-right{right:-15px;}
+@media(max-width:1000px){
+.veyra_skin_clinicxyzy-section{padding:22px 20px;}
+.veyra_skin_clinicxyzy-container{grid-template-columns:1fr 1px 1fr;gap:18px;}
+.veyra_skin_clinicxyzy-buttons{grid-column:1/-1;justify-content:center;}
+.veyra_skin_clinicxyzy-heading h2{font-size:25px;}
+.veyra_skin_clinicxyzy-leaf{opacity:.5;}
+}
+@media(max-width:600px){
+.veyra_skin_clinicxyzy-section{padding:30px 18px;}
+.veyra_skin_clinicxyzy-container{display:flex;flex-direction:column;align-items:center;gap:15px;text-align:center;}
+.veyra_skin_clinicxyzy-heading h2{font-size:27px;line-height:1.2;}
+.veyra_skin_clinicxyzy-divider{width:55px;height:1px;}
+.veyra_skin_clinicxyzy-description p{font-size:12px;line-height:1.6;}
+.veyra_skin_clinicxyzy-buttons{width:100%;justify-content:center;flex-wrap:wrap;gap:9px;}
+.veyra_skin_clinicxyzy-btn{padding:11px 13px;font-size:11px;}
+.veyra_skin_clinicxyzy-leaf{width:65px;height:80px;opacity:.4;}
+.veyra_skin_clinicxyzy-leaf-left{left:-20px;top:10px;transform:none;}
+.veyra_skin_clinicxyzy-leaf-right{right:-20px;top:auto;bottom:0;transform:none;}
+}
+@media(max-width:360px){
+.veyra_skin_clinicxyzy-heading h2{font-size:23px;}
+.veyra_skin_clinicxyzy-buttons{flex-direction:column;}
+.veyra_skin_clinicxyzy-btn{width:100%;box-sizing:border-box;}
+}
+
+/* marge */
+@media screen and (max-width:767px){
+.mobile-no-break br{display:none;}
+}
+@media only screen and (max-width:767px){
+section.veyra_skin_clinicyz-hero,section.veyra_skin_clinicyz-hero::before,section.veyra_skin_clinicyz-hero::after{background:none!important;background-image:none!important;background-color:#F5F8F7!important;}
+.veyra_skin_clinicxyz-hero::before{background-image:none!important;}
+}
+
+/* footer  */
+.site-footer-row.site-footer-row-columns-1 .site-footer-section { flex: 1; text-align: left!important;  min-width: 0 }
+/* social media */
+.veyra_skin_clinicxyz-footer-email{display:flex;align-items:center;gap:10px;margin-top:12px;}
+.veyra_skin_clinicxyz-footer-email a{color:inherit;text-decoration:none;font-size:15px;color:#000;}
+.veyra_skin_clinicxyz-footer-email a:hover{color:inherit;text-decoration:none;}
+.veyra_skin_clinicxyz-footer-email i{color:#A8D5C8;font-size:16px;}
+
+.veyra_skin_clinicxyz-footer-social{display:flex;align-items:center;gap:12px;margin-top:16px;}
+.veyra_skin_clinicxyz-footer-social a{display:flex;align-items:center;justify-content:center;width:36px;height:36px;background-color:#A8D5C8;color:#ffffff!important;border-radius:50%;font-size:18px;text-decoration:none;transition:0.3s ease;}
+.veyra_skin_clinicxyz-footer-social a:hover{background-color:#85BFAF;transform:translateY(-3px);text-decoration: none;}
+
